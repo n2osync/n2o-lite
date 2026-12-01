@@ -27,7 +27,7 @@
   <img src="https://raw.githubusercontent.com/n2osync/n2o-lite/main/.github/assets/n2o-sync-demo.gif" alt="Picking Notion pages in N2O Sync Lite and pulling them into an Obsidian vault as Markdown" width="820" />
 </p>
 
-https://github.com/user-attachments/assets/4c5866e5-bba8-4c89-bb12-624b41453eb8
+https://github.com/user-attachments/assets/9e98d014-bf0f-4f35-bd3f-34600673fa25
 
 <p align="center"><sub>What is N2O Sync, in one minute (<a href="https://youtu.be/eN_5NY4muB0">also on YouTube</a>). Lite brings your pages into Obsidian; sending edits back to Notion is in the full N2O.</sub></p>
 
